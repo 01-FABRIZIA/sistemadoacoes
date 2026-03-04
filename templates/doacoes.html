@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block title %}Doações{% endblock %}
+
+{% block content %}
+
+<h2 class="mb-4">Realizar Doação</h2>
+
+<div class="row">
+
+    <!-- FORM -->
+    <div class="col-md-4">
+        <div class="card p-4">
+            <h5 class="mb-3">Nova Doação</h5>
+
+            <form id="formDoacao">
+
+                <div class="mb-2">
+                    <select id="item_id" class="form-select" required>
+                        <option value="">Selecione o Item</option>
+                    </select>
+                </div>
+
+                <div class="mb-2">
+                    <select id="doador_id" class="form-select" required>
+                        <option value="">Selecione o Doador</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <select id="recebedor_id" class="form-select" required>
+                        <option value="">Selecione o Recebedor</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100">
+                    Doar
+                </button>
+
+            </form>
+        </div>
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='doacoes.js') }}"></script>
+
+{% endblock %}

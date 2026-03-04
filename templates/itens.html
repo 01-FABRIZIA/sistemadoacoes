@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+
+{% block title %}Itens{% endblock %}
+
+{% block content %}
+
+<h2 class="mb-4">Gerenciamento de Itens</h2>
+
+<div class="row">
+    <div class="col-md-4">
+        <div class="card p-4">
+            <h5 class="mb-3">Cadastrar Item</h5>
+
+            <form id="formItem">
+                <div class="mb-2">
+                    <input type="text" id="nome" class="form-control" placeholder="Nome do item" required>
+                </div>
+
+                <div class="mb-2">
+                    <input type="text" id="descricao" class="form-control" placeholder="Descrição" required>
+                </div>
+
+                <div class="mb-2">
+                    <input type="text" id="categoria" class="form-control" placeholder="Categoria" required>
+                </div>
+
+                <div class="mb-2">
+                    <input type="number" id="quantidade" class="form-control" min="1" placeholder="Quantidade" required>
+                </div>
+
+                <div class="mb-2">
+                    <select id="usuario_id" class="form-control" required>
+                        <option value="">Selecione o doador</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100">
+                    Cadastrar
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <div class="col-md-8">
+        <div class="card p-4">
+            <h5 class="mb-3">Itens Disponíveis</h5>
+
+            <table class="table table-hover align-middle">
+                <thead class="table-light">
+                    <tr>
+                        <th>ID</th>
+                        <th>Nome</th>
+                        <th>Descrição</th>
+                        <th>Categoria</th>
+                        <th>Qtd</th>
+                        <th>Doador</th>
+                        <th>Ação</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelaItens"></tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<script src="/static/itens.js"></script>
+
+{% endblock %}

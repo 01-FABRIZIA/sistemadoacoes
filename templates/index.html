@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+
+<h2 class="mb-4">Dashboard</h2>
+
+<div class="row">
+
+    <div class="col-md-4">
+        <div class="card p-4 text-center shadow-sm">
+            <h5>Total de Usuários</h5>
+            <h2 id="totalUsuarios">--</h2>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-4 text-center shadow-sm">
+            <h5>Itens Disponíveis</h5>
+            <h2 id="totalItens">--</h2>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-4 text-center shadow-sm">
+            <h5>COLETADOS</h5>
+            <h2 id="totalColetados">--</h2>
+        </div>
+    </div>
+
+</div>
+
+<!-- GRIDJS CSS -->
+<link href="https://unpkg.com/gridjs/dist/theme/mermaid.min.css" rel="stylesheet" />
+
+<div class="mt-4">
+    <div class="card p-4 shadow-sm">
+        <h5 class="mb-3">Itens COLETADOS</h5>
+
+        <!-- AQUI O GRID VAI RENDERIZAR -->
+        <div id="gridColetados"></div>
+
+    </div>
+</div>
+
+<!-- GRIDJS JS -->
+<script src="https://unpkg.com/gridjs/dist/gridjs.umd.js"></script>
+
+<script src="{{ url_for('static', filename='dashboard.js') }}"></script>
+
+{% endblock %}

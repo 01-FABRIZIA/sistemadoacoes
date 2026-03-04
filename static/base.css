@@ -1,0 +1,83 @@
+body {
+    overflow-x: hidden;
+    background-color: #f4f6f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+    height: 100vh;
+    background: #1e293b;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 240px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h4 {
+    padding: 20px;
+    text-align: center;
+    background: #0f172a;
+    margin: 0;
+    font-weight: 600;
+    font-size: 22px;
+}
+
+.sidebar a {
+    display: block;
+    color: #cbd5e1;
+    padding: 15px 20px;
+    text-decoration: none;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+.sidebar a:hover {
+    background: #334155;
+    color: white;
+}
+
+/* ===== CONTEÚDO ===== */
+.content {
+    margin-left: 240px;
+    padding: 30px;
+    min-height: 100vh;
+}
+
+/* ===== CARDS ===== */
+.card {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    border: none;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width: 768px) {
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .sidebar h4 {
+        display: none;
+    }
+
+    .sidebar a {
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    .content {
+        margin-left: 0;
+        padding: 20px;
+    }
+}
